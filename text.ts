@@ -1,5 +1,7 @@
-export const text = `You probably do not think of yourself as a gardener. From here it looks that way. You pull a note out of the pile, hold it up, and check the roots. Does it stand on its own? Is there soil around the concrete words? Some of what you read will be showy and hollow, and you will have to tell it apart from the plain thing that grew slowly and means it.
+export const text = `The light does not choose the ships. It turns, and whoever is out there takes what it gives. That is the whole job, and it is enough.
 
-I keep a bed of lettuce into September. By then the leaves are bitter and the slugs have done their part, but I go out anyway with a bowl and take only the outer ones, leaving the heart. My neighbor asks why I bother. I say because the bed is still giving, and because the small green things by the fence lean toward the light whether or not anyone is coming.
+I have been thinking about your side of the comparison. Two notes arrive. You hold them beside each other and look for the one that will not let go. Then the next pair, and the next. A keeper does not get to keep the boats. He trims the wick, winds the clock, and goes down the stairs to sleep while the beam keeps going without him.
 
-Today you are the one with the bowl. Take what is ready. Leave the rest. The bed is not in a hurry, and neither is the light.`;
+There is a satisfaction in a thing that runs after you leave it. I hope some line here stays lit long enough to reach you on the water. Not a flare. Just the ordinary turning, steady on the rocks, saying: here, this way, you are nearer than you think.
+
+Go easy on the stairs. The lamp is already wound.`;
