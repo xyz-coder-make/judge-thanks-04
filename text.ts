@@ -1,7 +1,5 @@
-export const text = `You drill in the dark, because the fish are more willing then and the ice tells you things by sound. The auger bites, throws shavings, breaks through with a wet thump. You clear the hole with the ladle and set the windbreak so your back is to it. Then you wait, and the waiting is most of the day.
+export const text = `You are reading this at some hour I will never see. I hope the room is ordinary: a lamp, a chair that takes your weight, a cup going cold. That is the picture I keep, because somewhere in the middle of all these notes is a person deciding which one to keep.
 
-A flag goes up and you walk, not run, because running on ice in boots is how you end up on your back. The line is thin. You bring the fish up hand over hand and lay it on the snow, and it is smaller than you hoped and heavier than you expected, the way most real things are.
+My grandmother's kettle rattled when it boiled and kept rattling until someone lifted it off. She called that sound the house clearing its throat, and stood at the window with her back to me, waiting, and the waiting was company.
 
-At noon you boil water on the little stove and eat soup with mittens on. The lake makes a sound like a door closing somewhere far under you.
-
-I do not know what you are fishing for in all these notes. But I hope something takes the bait, and that you feel the weight before you see it, and that the walk back is in daylight.`;
+Tonight you are the one at the window. Take the minute. The notes will still be here when you turn back.`;
