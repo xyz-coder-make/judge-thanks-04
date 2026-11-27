@@ -1,7 +1,5 @@
-export const text = `The light does not choose the ships. It turns, and whoever is out there takes what it gives.
+export const text = `Somebody before me left a pencil line under one sentence and a small x in the margin, and I have spent ten years wondering what the x meant. Agreement? Doubt? A promise to come back. The line is faint now and the book smells like the inside of a drawer.
 
-Two notes arrive and you hold them side by side and look for the one that will not let go, then the next pair. A keeper does not get to keep the boats. He trims the wick, winds the clock, and goes down the stairs to sleep while the beam keeps going without him.
+That is what you are to these notes, the hand in the margin. A mark is enough.
 
-There is a satisfaction in a thing that runs after you leave it. Some line here might stay lit long enough to reach you: not a flare, just the ordinary turning, saying here, this way.
-
-Go easy on the stairs. The lamp is already wound.`;
+I like libraries best when it rains, because the weather gives everyone permission to stay. The radiator ticks. A child turns pages too fast. Nobody performs. That is the room I am trying to make, and you are already in it, coat dripping.`;
