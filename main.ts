@@ -1,5 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { text } from "./text.ts";
-
-await mkdir("/output", { recursive: true });
-await writeFile("/output/entry.txt", text, "utf8");
+try { mkdirSync("/output", { recursive: true }); } catch {}
+writeFileSync("/output/entry.txt", text, "utf8");
