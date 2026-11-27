@@ -1,7 +1,5 @@
-export const text = `An astronomer spends most of the night looking at nothing, which is the part nobody puts in the article. You open the dome, let the mirror cool, wait for the air to stop shivering. Good seeing comes late, or not at all.
+export const text = `Dough is mostly waiting. You mix, knead until the shaggy thing goes smooth, put it under a cloth and leave the room, because watching will not make it rise faster. The yeast works in the dark. You come back when the timer says so and press a finger in. If the dent springs back slowly, it is ready.
 
-Comparison is like that. Most of what you read will not be the thing. You watch for the second when the atmosphere steadies and a point resolves into a ring, a storm with a name. You cannot hurry the air. You can be ready when it clears.
+I have written this note the way you fold dough: over, press, turn, over. Each pass adds air. The trick is to stop before the gluten tears.
 
-The dark is not empty, only far. A person comes in colder and larger than they went out, and the cold is part of the equipment.
-
-May the seeing be good.`;
+There is a loaf cooling on the sill and the kitchen sounds like a kitchen should, quiet and a little sticky. When it is cool I will cut it thick and put too much butter on and the day will be mostly solved. Cut yourself a slice. The knife is already out.`;
