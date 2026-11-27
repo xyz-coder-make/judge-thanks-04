@@ -1,5 +1,7 @@
-export const text = `Dough is mostly waiting. You mix, knead until the shaggy thing goes smooth, put it under a cloth and leave the room, because watching will not make it rise faster. The yeast works in the dark. You come back when the timer says so and press a finger in. If the dent springs back slowly, it is ready.
+export const text = `A basting stitch is meant to be pulled out. You run it long and loose through two pieces so they hold still while the real seam goes in, then cut it and draw it free. It leaves small holes that close when the garment is washed.
 
-I have written this note the way you fold dough: over, press, turn, over. Each pass adds air. The trick is to stop before the gluten tears.
+Most of the work of deciding is basting. You tack one note to another, step back, see how the shoulder hangs, pull the thread, try the next pair. The stitches are not the garment. They keep the cloth from sliding.
 
-There is a loaf cooling on the sill and the kitchen sounds like a kitchen should, quiet and a little sticky. When it is cool I will cut it thick and put too much butter on and the day will be mostly solved. Cut yourself a slice. The knife is already out.`;
+I keep a tin of bent pins my mother used. Some are rusted at the tip and I reach for those first, because a bent pin will hold where a straight one will not.
+
+Here is the seam. Squint at it as long as you like, then draw the thread out.`;
