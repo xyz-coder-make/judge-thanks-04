@@ -1,12 +1,16 @@
-export const text = `The queue has a rule and you keep it.
-One entry at a time, the quiet one not spoiled by the loud one behind it.
+export const text = `The house texts are plain as bread
+and they were written to be.
+Your job is the harder one,
+reading both,
+holding the plain ones and the strange ones in the same hand.
 
-None of that shows from outside.
-It shows in the writing that survived a fair read and the writing that did not.
-A quick read leaves no mark on the page, only on the person who wrote it.
+I am not asking for a reward here.
+The comparison you make,
+entry against entry,
+is a kind of attention nobody thanks you for,
+because it happens above the text
+where no line of it can be seen.
 
-You are doing the boring half of this well.
-Thank you for holding the order.
-
-The next file is somebody's whole morning,
-and it will get the same minutes you gave me.`;
+So, thank you.
+The plain bread was good.
+So was the rest of it.`;
