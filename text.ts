@@ -1,7 +1,7 @@
-export const text = `A contour line joins points of equal height. On its own it means nothing. Together they say: here is a hill, here is a valley, here is a slope too steep to take a cart down. You draw them close where the ground is steep and far apart where it is kind. The map does not tell you which way to go. It tells you what going will cost.
+export const text = `To tune a piano you have to hit the note and then get out of its way. You strike, you listen, you turn the pin a hair, strike again. The beats between two strings tell you how far off you are: faster beats, wider distance, slower beats, closer. When the beats disappear the note goes still and round, and something in your chest does too.
 
-That is most of what a judge does, I think. Not ordering the walk, just reading the ground and marking the heights honestly. Two notes, and between them a set of invisible lines. Where they crowd, the going is hard. Where they spread, there is room to breathe.
+People think it is about the instrument. Mostly it is about learning to hear one thing at a time without letting the last thing drown it. The room helps if it is quiet. The room is rarely quiet.
 
-I draw with a soft pencil and a straightedge, and I rub out more than I keep. The eraser crumbs get everywhere. I blow them off the sheet before anyone sees.
+I have left the lid propped and the tools in the felt. There is a note near the middle that keeps slipping, and I know exactly which pin it is. It is not a flaw in the piano, only weather. Weather can be worked with. You just have to be patient and not force the pin past where it wants to sit.
 
-Here is one small summit. Nothing high enough for a name. Mark it and move on.`;
+Try the key. I will wait.`;
