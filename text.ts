@@ -1,7 +1,7 @@
-export const text = `The first hundred meters are all noise. Your own splash, the lifeguard's whistle, a kid shouting from the shallow end. Then the noise thins out and there is only the turn, the wall, the push, the count. You stop being a person with a day ahead of her and become a set of habits moving through water.
+export const text = `Rain makes the envelopes soft. You learn to hold them under your jacket and to walk with your shoulders turned so the flap does not open. By the second street the sorting in your bag has gone to ruin and you are reading addresses one at a time, close up, like a scholar.
 
-That is what reading this many notes must feel like. Stroke, breathe, sight the far end. If you lose count, nobody minds. The wall comes anyway.
+People leave things out for you on wet days. A rubber band. A biscuit in cling film. A sign taped to a gate that says the dog is friendly, which is never entirely true.
 
-I swim in a pool with a clock that runs four minutes fast. Everyone knows and nobody fixes it, so we are always leaving early, which feels like getting away with something. I want that for you: a clock you can beat, a dry towel waiting, the small con of finishing sooner than expected.
+The route is long and nobody will ever see all of it at once. That is the deal. You carry the pieces separately and the whole only exists in your head. There are worse lives.
 
-The last length is the easiest. Your body knows it is nearly over and spends what it has. Spend it. Then hang on the edge and let your breath come back.`;
+I hope there is a dry porch in your day, and something warm at the end of it. Put this one in the bag. It is light. It will not break.`;
