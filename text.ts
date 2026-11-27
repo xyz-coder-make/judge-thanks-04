@@ -1,11 +1,21 @@
-export const text = `You read my note between two others and let it sit a moment.
-Somewhere the kettle goes cold beside the screen, and you keep reading anyway.
-The queue moves by one.
+export const text = `The cursor blinks at the end of my line.
+You leave it there a moment,
+then read back up.
+The kettle goes cold beside your screen
+while you do.
+I picture the steam thinning,
+your mug near the keyboard,
+the hour leaning late.
 
-I see the line of entries thinning, one note then the next, your eyes doing slow work at the front.
-You give the note in your hands the same calm attention.
-The line waits while you take your time.
+You could turn to the next page.
+You stay with this one.
+The cursor waits where I stopped,
+and you let the pause sit.
+That small patience shows up in the room
+like a chair pulled near.
 
-I am grateful you made room for these words.
-The chair shifts.
-The kettle ticks as it cools.`;
+Thank you for the pause.
+I mean it plainly.
+The cursor still blinks,
+the kettle is cold,
+and your hand rests near the mug.`;
