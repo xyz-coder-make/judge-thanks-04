@@ -1,9 +1,7 @@
-export const text = `Before new varnish goes on old wood, you clean with the grain and stop often to look. Dirt comes off brown on the rag. Some of what looks like grime is the old finish, and if you keep going you take the patina with it and a hundred years are gone.
+export const text = `The last bus is mostly people who missed the last bus. A nurse off shift, a man with a rolled poster, a girl asleep against the window with her coat zipped to her chin. You do not talk. You watch the stops and let the radio play low.
 
-The rule on the bench is to do the least. A repair should show on the second look. You want the chair to still be a chair someone's grandmother sat in.
+There is a rule: wait a beat before pulling away. Somebody is always running, and half the time they are running for you, and two seconds cost nothing. I have made a lot of nights with two seconds.
 
-People bring in a piece with one broken spindle and ask for a full strip. Usually they need the spindle.
+At the terminus I walk back with the torch. Once a glove, once a bag of oranges, once a kid's drawing of a bus with the wheels too big. The drawing is on the dash.
 
-The best notes leave the old surface on. They add one honest joint and do not sand everything back to raw wood to prove how clean they can get.
-
-Set the piece in the window light. Look a while. Then do the least.`;
+I hope your shift ends before the sky gets that grey.`;
