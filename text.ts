@@ -1,7 +1,7 @@
-export const text = `The last bus is mostly people who missed the last bus. A nurse off shift, a man with a rolled poster, a girl asleep against the window with her coat zipped to her chin. You do not talk. You watch the stops and the mirrors and let the radio play low.
+export const text = `A dry wall holds because the stones lean into each other and into the middle of the wall. You do not need mortar. You need to sort: big flat ones for the base, small ones to lock the faces, a capstone that sheds water. You set each stone once; if it rocks, take it out and try another. The wall gets its strength from being wider at the bottom and from the faces tied through.
 
-There is a rule: wait a beat before pulling away. Somebody is always running, and half the time they are running for you, and the extra two seconds cost nothing. I have made a lot of people's nights with two seconds.
+When you run the string line it is only there to keep you honest. The wall decides the rest.
 
-At the terminus I walk to the back with the torch and check the seats. Once I found a glove, once a bag of oranges, once a kid's drawing of a bus with the wheels too big. I keep the drawing on the dash.
+There is a stretch on the hill that has stood since my grandfather. I add to it every spring, one or two stones a day, where the frost has pushed a gap. The gap says where the next stone goes. You do not argue with the gap.
 
-The garage smells of diesel and coffee and the end of the day. The bus cools down with little ticks. I hope your shift ends before the sky gets that grey, and that somebody holds a door for you on the way in.`;
+When you finish a section you walk the other side and look along it. If it leans, you will see the sky through the joints. If it is right, it looks like it grew. May your rows come out true.`;
