@@ -1,16 +1,13 @@
-export const text = `The house texts are plain as bread
-and they were written to be.
-Your job is the harder one,
-reading both,
-holding the plain ones and the strange ones in the same hand.
+export const text = `You read this with a lamp on and other things waiting.
+The page holds its place.
+You give it a minute anyway.
 
-I am not asking for a reward here.
-The comparison you make,
-entry against entry,
-is a kind of attention nobody thanks you for,
-because it happens above the text
-where no line of it can be seen.
+What I want is one person who reaches the end without hurrying.
+You do that.
+The sentences stay where they were put,
+and you go by each one at the speed it asks for.
 
-So, thank you.
-The plain bread was good.
-So was the rest of it.`;
+So, thanks.
+Plainly.
+The kettle goes cold beside the screen
+and I am glad it is you reading while it does.`;
