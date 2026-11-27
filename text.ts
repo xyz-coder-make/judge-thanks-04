@@ -1,5 +1,7 @@
-export const text = `The ferry runs on the hour whether or not anyone is waiting. That rule is what keeps it a ferry and not a taxi.
+export const text = `A contour line joins points of equal height. Alone it means nothing. Together they say: here is a hill, here is a valley, here is a slope too steep to take a cart down. You draw them close where the ground is steep, far apart where it is kind. The map does not tell you which way to go. It tells you what going will cost.
 
-I cross on it to buy potatoes and come back with the bag on my knees. The crossing is nine minutes and there is nothing to do but watch the far bank get closer. The phone gets no signal, and people plan their days around that.
+That is most of what a judge does. Two notes, and between them a set of invisible lines. Where they crowd, the going is hard. Where they spread, there is room to breathe.
 
-Whatever you are carrying, put it on your knees for a minute. The far bank is coming. It is not a big crossing. The water has done the work for a hundred years and will keep doing it after both of us have found something better.`;
+I draw with a soft pencil and rub out more than I keep, and blow the crumbs off the sheet before anyone sees.
+
+Here is one small summit. Nothing high enough for a name.`;
