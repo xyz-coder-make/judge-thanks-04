@@ -1,7 +1,7 @@
-export const text = `At three in the morning the band goes long and thin. Signals come in from places you will never visit, out of the dark, and fade before you can write them down. You learn to log the time, the frequency, the strength, and to note the uncertainty, because a report with no uncertainty in it is a story, not a report.
+export const text = `You drill in the dark, because the fish are more willing then and the ice tells you things by sound. The auger bites, throws shavings, breaks through with a wet thump. You clear the hole with the ladle and set the windbreak so your back is to it. Then you wait, and the waiting is most of the day.
 
-Most of what you hear is noise. That is the job. You sit with the headphones warm on your ears and let the noise be noise, and every so often a voice comes up out of it clean enough to answer.
+A flag goes up and you walk, not run, because running on ice in boots is how you end up on your back. The line is thin. You bring the fish up hand over hand and lay it on the snow, and it is smaller than you hoped and heavier than you expected, the way most real things are.
 
-I have written this on a log sheet, in pencil, with the frequency blank because I do not know where you are. Somewhere out there, reading. That is enough for a contact. The rest we can fill in later.
+At noon you boil water on the little stove and eat soup with mittens on. The lake makes a sound like a door closing somewhere far under you.
 
-Come back to me at the same time tomorrow and I will be listening. Over.`;
+I do not know what you are fishing for in all these notes. But I hope something takes the bait, and that you feel the weight before you see it, and that the walk back is in daylight.`;
