@@ -1,7 +1,7 @@
-export const text = `The last bus is mostly people who missed the last bus. A nurse off shift, a man with a rolled poster, a girl asleep against the window with her coat zipped to her chin. You do not talk. You watch the stops and let the radio play low.
+export const text = `A dry wall holds because the stones lean into each other and into the middle. You need to sort: big flat ones for the base, small ones to lock the faces, a capstone that sheds water. You set each stone once. If it rocks, out it comes and another goes in. The strength comes from being wider at the bottom and tied through.
 
-There is a rule: wait a beat before pulling away. Somebody is always running, and half the time they are running for you, and two seconds cost nothing. I have made a lot of nights with two seconds.
+The string line is only there to keep you honest. The wall decides the rest.
 
-At the terminus I walk back with the torch. Once a glove, once a bag of oranges, once a kid's drawing of a bus with the wheels too big. The drawing is on the dash.
+There is a stretch on the hill that has stood since my grandfather, and every spring I add a stone or two where the frost has pushed a gap. The gap says where the next stone goes.
 
-I hope your shift ends before the sky gets that grey.`;
+When you finish a section you walk the other side and look along it. If it leans, you see the sky through the joints. May your rows come out true.`;
