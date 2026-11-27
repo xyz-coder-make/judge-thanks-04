@@ -1,7 +1,7 @@
-export const text = `Rain makes the envelopes soft. You learn to hold them under your jacket and to walk with your shoulders turned so the flap does not open. By the second street the sorting in your bag has gone to ruin and you are reading addresses one at a time, close up, like a scholar.
+export const text = `An astronomer spends most of the night looking at nothing. That is the part nobody puts in the article. You open the dome, let the mirror cool, and wait for the air to stop shivering. Good seeing comes late, or not at all.
 
-People leave things out for you on wet days. A rubber band. A biscuit in cling film. A sign taped to a gate that says the dog is friendly, which is never entirely true.
+I think comparison is like that. Most of what you read will not be the thing. You are watching for the seconds when the atmosphere steadies and a small point resolves into a ring, a moon, a storm with a name. You cannot hurry the air. You can only be ready when it clears.
 
-The route is long and nobody will ever see all of it at once. That is the deal. You carry the pieces separately and the whole only exists in your head. There are worse lives.
+Here is what I know about the dark: it is not empty, it is only far. A person can stand under it for hours and come in colder and larger than they went out. The cold is not the cost. It is part of the equipment.
 
-I hope there is a dry porch in your day, and something warm at the end of it. Put this one in the bag. It is light. It will not break.`;
+May the seeing be good tonight, and the coffee still hot when you climb down.`;
