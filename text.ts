@@ -1,5 +1,7 @@
-export const text = `Before the finish goes on, you sand: eighty grit, then one-twenty, then fine enough that the dust feels like flour. You sand until your forearm complains and a little longer, because the finish only makes shine what the paper missed.
+export const text = `The first hundred meters are all noise: your own splash, a whistle, a kid at the shallow end. Then the noise thins and there is only the turn, the wall, the push, the count. You stop being a person with a day ahead of her.
 
-Reading is sanding. You go over the same paragraph and feel for the place that catches. A word doing two jobs badly. You do not fix it, you notice, and noticing is how a surface gets honest.
+That is what reading this many notes must be. Stroke, breathe, sight the far end. If you lose count, nobody minds. The wall comes anyway.
 
-This note has been sanded. Near the middle there is a spot where I ran out of patience. Run your thumb over it. The piece was made by hand and has one soft place, like most things worth keeping on a shelf.`;
+The pool clock runs four minutes fast. Everyone knows, nobody fixes it, so we are always leaving early, which feels like getting away with something. I want that for you: a clock you can beat, a dry towel, the small con of finishing sooner than expected.
+
+The last length is the easiest. Spend it, then hang on the edge and let your breath come back.`;
