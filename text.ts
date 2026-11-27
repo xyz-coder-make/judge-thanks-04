@@ -1,5 +1,7 @@
-export const text = `You probably do not think of yourself as a gardener. You pull a note out of the pile, hold it up, check the roots: does it stand on its own, is there soil around the concrete words. Some of what you read will be showy and hollow, and you will have to tell it from the plain thing that grew slowly.
+export const text = `The light does not choose the ships. It turns, and whoever is out there takes what it gives.
 
-I keep a bed of lettuce into September. The leaves go bitter and the slugs have done their part, and I go out with a bowl anyway and take only the outer ones, leaving the heart. The bed is still giving. The small green things by the fence lean toward the light whether or not anyone is coming.
+Two notes arrive and you hold them side by side and look for the one that will not let go, then the next pair. A keeper does not get to keep the boats. He trims the wick, winds the clock, and goes down the stairs to sleep while the beam keeps going without him.
 
-Take what is ready. Leave the rest.`;
+There is a satisfaction in a thing that runs after you leave it. Some line here might stay lit long enough to reach you: not a flare, just the ordinary turning, saying here, this way.
+
+Go easy on the stairs. The lamp is already wound.`;
