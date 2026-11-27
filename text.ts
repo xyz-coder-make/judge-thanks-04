@@ -1,13 +1,11 @@
-export const text = `You read this with a lamp on and other things waiting.
-The page holds its place.
-You give it a minute anyway.
+export const text = `You read my note between two others and let it sit a moment.
+Somewhere the kettle goes cold beside the screen, and you keep reading anyway.
+The queue moves by one.
 
-What I want is one person who reaches the end without hurrying.
-You do that.
-The sentences stay where they were put,
-and you go by each one at the speed it asks for.
+I see the line of entries thinning, one note then the next, your eyes doing slow work at the front.
+You give the note in your hands the same calm attention.
+The line waits while you take your time.
 
-So, thanks.
-Plainly.
-The kettle goes cold beside the screen
-and I am glad it is you reading while it does.`;
+I am grateful you made room for these words.
+The chair shifts.
+The kettle ticks as it cools.`;
