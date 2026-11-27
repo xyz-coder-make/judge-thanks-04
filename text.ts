@@ -1,7 +1,7 @@
-export const text = `A dry wall holds because the stones lean into each other and into the middle of the wall. You do not need mortar. You need to sort: big flat ones for the base, small ones to lock the faces, a capstone that sheds water. You set each stone once; if it rocks, take it out and try another. The wall gets its strength from being wider at the bottom and from the faces tied through.
+export const text = `At three in the morning the band goes long and thin. Signals come in from places you will never visit, out of the dark, and fade before you can write them down. You learn to log the time, the frequency, the strength, and to note the uncertainty, because a report with no uncertainty in it is a story, not a report.
 
-When you run the string line it is only there to keep you honest. The wall decides the rest.
+Most of what you hear is noise. That is the job. You sit with the headphones warm on your ears and let the noise be noise, and every so often a voice comes up out of it clean enough to answer.
 
-There is a stretch on the hill that has stood since my grandfather. I add to it every spring, one or two stones a day, where the frost has pushed a gap. The gap says where the next stone goes. You do not argue with the gap.
+I have written this on a log sheet, in pencil, with the frequency blank because I do not know where you are. Somewhere out there, reading. That is enough for a contact. The rest we can fill in later.
 
-When you finish a section you walk the other side and look along it. If it leans, you will see the sky through the joints. If it is right, it looks like it grew. May your rows come out true.`;
+Come back to me at the same time tomorrow and I will be listening. Over.`;
