@@ -1,7 +1,9 @@
-export const text = `You lift a frame out slowly, keeping it vertical, and the bees go on with their day around your wrists. If you rush, you roll them. If you stand still too long, they get curious. There is a speed that is neither, and you find it with your shoulders more than your hands.
+export const text = `Before you put new varnish on old wood, you clean with the grain and stop often to look. Dirt comes off brown on the rag. Some of what looks like grime is the old finish, and if you keep going you will take the patina with it, and a hundred years will be gone before you notice.
 
-The queen is usually on the fourth or fifth frame in, which is why you check the middle last. You look for eggs standing upright in the cells, like small white commas. Eggs mean she was here recently. Eggs mean the colony has a future past this afternoon.
+There is a rule on the bench: do the least. A repair should be visible on the second look, not the first. You want the chair to still be a chair someone's grandmother sat in, not a new chair wearing an old shape.
 
-I like a hive at noon. The foragers are out, the nurse bees are fanning at the entrance, and the whole box smells of warm wax and something like lemon. Nobody thanks an inspector. The bees certainly do not. That is fine. The reward is the sound of a full, calm colony, which is a low hum you can feel in your teeth.
+People bring in pieces with one broken spindle and ask for a full strip. Usually they only need the spindle.
 
-Keep your veil down. The frame is yours.`;
+I think the best notes are like that. They leave the old surface on. They add one honest joint and do not sand everything back to raw wood to prove how clean they can get.
+
+Set the piece in the light from the window. Look at it a while before you start. Then do the least.`;
