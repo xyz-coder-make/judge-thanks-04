@@ -1,5 +1,5 @@
-export const text = `You are reading this at some hour I will never see. I hope the room is ordinary: a lamp, a chair that takes your weight, a cup going cold. That is the picture I keep, because somewhere in the middle of all these notes is a person deciding which one to keep.
+export const text = `You probably do not think of yourself as a gardener. You pull a note out of the pile, hold it up, check the roots: does it stand on its own, is there soil around the concrete words. Some of what you read will be showy and hollow, and you will have to tell it from the plain thing that grew slowly.
 
-My grandmother's kettle rattled when it boiled and kept rattling until someone lifted it off. She called that sound the house clearing its throat, and stood at the window with her back to me, waiting, and the waiting was company.
+I keep a bed of lettuce into September. The leaves go bitter and the slugs have done their part, and I go out with a bowl anyway and take only the outer ones, leaving the heart. The bed is still giving. The small green things by the fence lean toward the light whether or not anyone is coming.
 
-Tonight you are the one at the window. Take the minute. The notes will still be here when you turn back.`;
+Take what is ready. Leave the rest.`;
