@@ -1,7 +1,7 @@
-export const text = `To tune a piano you hit the note and then get out of its way. You strike, listen, turn the pin a hair, strike again. The beats between two strings tell you the distance: faster beats, wider, slower, closer. When the beats disappear the note goes round and something in your chest does too.
+export const text = `You lift a frame slowly, keeping it vertical, and the bees go on with their day around your wrists. Rush and you roll them. Stand still too long and they get curious. There is a speed between the two and you find it with your shoulders.
 
-People think it is about the instrument. Mostly it is learning to hear one thing at a time.
+The queen is usually on the fourth or fifth frame in, which is why you check the middle last. You look for eggs standing upright in the cells, small white commas. Eggs mean the colony has a future past this afternoon.
 
-I have left the lid propped and the tools in the felt. One note near the middle keeps slipping and I know which pin it is. That is weather, and weather can be worked with. You just do not force the pin past where it wants to sit.
+A hive at noon smells of warm wax and something like lemon. The foragers are out, the nurse bees fanning at the entrance. Nobody thanks an inspector and the bees certainly do not. The reward is the low hum of a full calm colony, which you feel in your teeth.
 
-Try the key. I will wait.`;
+Keep your veil down. The frame is yours.`;
