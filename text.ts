@@ -1,7 +1,7 @@
-export const text = `A basting stitch is meant to be pulled out. You run it long and loose through two pieces of cloth so they hold still while the real seam goes in, and then you cut the thread and draw it free. It leaves small holes that close when the garment is washed. Nobody sees where it was.
+export const text = `Every room has a floor of sound. The hum of a fridge two rooms over, the filament in a bulb, the building settling. Engineers call it room tone and record thirty seconds of it before anyone speaks, so the silences in the edit have something to sit in. Pure silence sounds fake. It makes people lean in and distrust the scene.
 
-Most of the work of deciding is basting. You tack one note to another, step back, see how the shoulder hangs. Then you pull the thread and try the next pair. The stitches are not the garment. They only keep the cloth from sliding.
+I have been listening to the tone under your work. The little clicks between one note and the next. The way attention changes the air pressure when a pair is close. You do not get a mute button. You get an ear and the choice of what to lay on top.
 
-I keep a tin of bent pins my mother used. Some are rusted at the tip. I still reach for them first, out of habit and because a bent pin will hold where a straight one will not.
+So here is a small clean signal for the track: a chair pulled out, a window opened, somebody in another room laughing at a thing you cannot see. It sits under everything. It is not silence, it is company, and it does not ask you to fill it.
 
-Here is the seam. Here is the light. Take your time squinting at it. Then draw the thread out and let the fabric fall where it wants.`;
+Roll the take when you are ready.`;
