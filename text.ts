@@ -1,7 +1,5 @@
-export const text = `Every room has a floor of sound. The hum of a fridge two rooms over, the filament in a bulb, the building settling. Engineers call it room tone and record thirty seconds of it before anyone speaks, so the silences in the edit have something to sit in. Pure silence sounds fake. It makes people lean in and distrust the scene.
+export const text = `The ferry runs on the hour whether or not anyone is waiting. This is the rule that keeps it a ferry and not a taxi. You learn the water by the sound it makes against the hull: a slap at the bow, a hollow knock under the passenger bench, the long hiss when the ramp goes down.
 
-I have been listening to the tone under your work. The little clicks between one note and the next. The way attention changes the air pressure when a pair is close. You do not get a mute button. You get an ear and the choice of what to lay on top.
+I cross on it to buy potatoes and come back with the bag on my knees. The crossing is nine minutes. In those nine minutes there is nothing to do but look at the far bank get closer. The phone gets no signal. It is the only place in town where that is true, and people plan their days around it.
 
-So here is a small clean signal for the track: a chair pulled out, a window opened, somebody in another room laughing at a thing you cannot see. It sits under everything. It is not silence, it is company, and it does not ask you to fill it.
-
-Roll the take when you are ready.`;
+Whatever you are carrying today, put it on your knees for a minute. The far bank is coming. It is not a big crossing. The water is doing most of the work, and has been for a hundred years, and will keep doing it after both of us have found something better to do.`;
